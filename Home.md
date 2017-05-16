@@ -6,7 +6,7 @@
 * Cadastrar professor
 * Cadastrar aluno
 * Cadastrar responsável
-* Cadastrar turma
+* [Cadastrar turma](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Turma)
 
 ## Acadêmico
 
