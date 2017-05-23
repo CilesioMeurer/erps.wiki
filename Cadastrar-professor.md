@@ -2,7 +2,7 @@
 
 ## DESCRIÇÃO
 
-1. Efetuar o cadastro do aluno no sistema.
+Efetuar o cadastro do aluno no sistema.
 
 ## ATORES
 
