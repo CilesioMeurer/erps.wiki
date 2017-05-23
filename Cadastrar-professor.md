@@ -9,6 +9,10 @@
 1. Secretaria
 2. Pré-Condições
 
+## PRÉ-CONDIÇÕES
+
+1. Ser responsável por uma disciplina.
+
 ## FLUXO PRINCIPAL
 
 1. O usuário acessa o cadastro de professores.
