@@ -22,7 +22,7 @@ Efetuar o cadastro da disciplina no sistema.
 6. O usuário preenche todos os campos.
 7. O usuário clica em "Salvar".
 8. Sistema valida as informações de acordo com as regras: RN1, RN2.
-9. Sistema exibe mensagem de sucesso "Disciplina Cadastrada feita com sucesso"
+9. Sistema exibe mensagem de sucesso "Disciplina Cadastrada feita com sucesso".
 
 ## Fluxos alternativos
 
