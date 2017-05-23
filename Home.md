@@ -5,7 +5,7 @@
 * [Cadastrar disciplina](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Disciplina)
 * [Cadastrar professor](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-professor)
 * [Cadastrar aluno](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Aluno)
-* Cadastrar responsável
+* [Cadastrar responsável](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Respons%C3%A1vel)
 * [Cadastrar turma](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Turma)
 
 ## Acadêmico
