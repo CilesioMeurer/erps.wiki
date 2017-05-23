@@ -2,26 +2,27 @@
 
 ## Descrição
 
-Efetuar o cadastro da disciplina no sistema
+Efetuar o cadastro da disciplina no sistema.
 
 ## Atores
 
-1. Secretária
+1. Secretária.
 
 ## Pré-Condição
 
-1. Ter um professor qualificado disponível para a disciplina
+1. Ter um professor qualificado disponível para a disciplina.
 
 ## Fluxo Principal
 
 1. Usuário acessa Cadastrar Disciplina.
-2. O sistema exibe todas as disciplinas disponíveis para o cadastro.
+2. O sistema mostra as disciplinas que ele já esta cadastrado e logo abaixo exibe as disciplinas disponíveis para o cadastro.
 3. O usuário seleciona a disciplina que tem interesse em cursar.
-4. O usuário clica em "INCLUIR"
+4. O usuário clica em "INCLUIR".
 5. O sistema exibe uma tela de cadastro na disciplina, com os campos: PROFESSOR RESPONSÁVEL, NOME DA DISCIPLINA, CARGA HORARIA.
-6. O usuário preenche todos os campos e clica em "Salvar"
-7. Sistema valida as informações de acordo com as regras: RN1, RN2
-8. Sistema exibe mensagem de sucesso "Disciplina Cadastrada feita com sucesso"
+6. O usuário preenche todos os campos.
+7. O usuário clica em "Salvar".
+8. Sistema valida as informações de acordo com as regras: RN1, RN2.
+9. Sistema exibe mensagem de sucesso "Disciplina Cadastrada feita com sucesso"
 
 ## Fluxos alternativos
 
@@ -33,8 +34,8 @@ Efetuar o cadastro da disciplina no sistema
 
 ### (ALUNO)
 
-1. PROFESSOR RESPONSÁVEL
-2. NOME DISCIPLINA
+1. PROFESSOR RESPONSÁVEL.
+2. NOME DISCIPLINA.
 3. CARGA HORARIA.
 
 ## REGRAS DE NEGÓCIO
