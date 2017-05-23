@@ -2,21 +2,21 @@
 
 ## DESCRIÇÃO
 
-1. Efetuar o cadastro do aluno no sistema.
+Efetuar o cadastro do aluno no sistema.
 
 ## ATORES
 
-1. Funcionário da Secretaria
+1. Secretaria.
 
 ## PRÉ-CONDIÇÕES
 
-1. Ter um responsável
+1. Ter um responsável.
 
 ## FLUXO PRINCIPAL
 
 1. O Usuário acessa o cadastro de alunos.
 2. Sistema exibe os alunos já cadastrados.
-3. Usuário seleciona a opção "INCLUIR"
+3. Usuário seleciona a opção "INCLUIR".
 4. Sistema exibe a tela de cadastro de alunos com os campos: NOME, TURNO, CURSO, ANO, DISCIPLINA.
 5. O usuário preenche todos os campos.
 6. O usuário clica em "SALVAR".
@@ -33,14 +33,14 @@
 
 ### (ALUNO)
 
-1. Nome
-2. Curso
-3. Disciplina
-4. Ano Letivo
-5. Endereço
-6. RG
-7. CPF
-8. Telefone
+1. Nome.
+2. Curso.
+3. Disciplina.
+4. Ano Letivo.
+5. Endereço.
+6. RG.
+7. CPF.
+8. Telefone.
 
 ## REGRAS DE NEGÓCIO
 
