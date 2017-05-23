@@ -3,7 +3,7 @@
 ## Cadastros
 
 * [Cadastrar disciplina](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Disciplina)
-* Cadastrar professor
+* [Cadastrar professor](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-professor)
 * Cadastrar aluno
 * Cadastrar responsável
 * [Cadastrar turma](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Turma)
