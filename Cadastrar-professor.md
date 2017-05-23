@@ -6,8 +6,7 @@
 
 ## ATORES
 
-1. Secretaria
-2. Pré-Condições
+1. Secretaria.
 
 ## PRÉ-CONDIÇÕES
 
@@ -21,21 +20,21 @@
 4. Sistema exibe a tela de cadastro de professores com os campos: NOME, TURNO, CURSO, DISCIPLINA.
 5. O usuário preenche todos os campos.
 6. Usuário clica em "SALVAR".
-7. O sistema valida as informações de acordo com as regras: RN1, RN2
-8. Sistema exibe mensagem de sucesso "Professor cadastrado feito com sucesso"
+7. O sistema valida as informações de acordo com as regras: RN1, RN2.
+8. Sistema exibe mensagem de sucesso "Professor cadastrado feito com sucesso".
 
 ## FLUXOS ALTERNATIVOS
 
 **Nome de professor duplicado**
 
-1. Sistema valida regra de negocio RN1
+1. Sistema valida regra de negocio RN1.
 
 ## ESTRUTURAS DE DADOS
 
 ### (ALUNO)
 
-1. Nome
-2. Aluno Responsável
+1. Nome.
+2. Aluno Responsável.
 
 ## REGRAS DE NEGÓCIO
 
