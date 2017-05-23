@@ -27,7 +27,7 @@ Efetuar cadastro do responsável do aluno no sistema.
 
 **Nome de responsável duplicado**
 
-Sistema valida regra de negocio RN1.
+1. Sistema valida regra de negocio RN1.
 
 ## ESTRUTURAS DE DADOS
 
