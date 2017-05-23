@@ -46,4 +46,4 @@ Efetuar o cadastro do aluno no sistema.
 
 **(R1)** Validar o nome da aluno
 
-1. O sistema deve permitir o cadastro de alunos com um nome já existente se eles tiverem uma matrícula diferente.
+* O sistema deve permitir o cadastro de alunos com um nome já existente se eles tiverem uma matrícula diferente.
