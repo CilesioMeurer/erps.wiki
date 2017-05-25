@@ -31,10 +31,10 @@ Efetuar o cadastro do aluno no sistema.
 
 ## ESTRUTURAS DE DADOS
 
-### (ALUNO)
+### (PROFESSOR)
 
 1. Nome.
-2. Aluno Responsável.
+2. Disciplina Responsável.
 
 ## REGRAS DE NEGÓCIO
 
