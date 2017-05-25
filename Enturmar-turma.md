@@ -10,8 +10,8 @@ Efetua a inclusão do aluno em uma turma.
 
 ## PRÉ-CONDIÇÕES
 
-1. [Cadastrar Aluno].
-2. [Cadastrar Turma].
+1. [Cadastrar Aluno](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Aluno)
+2. [Cadastrar Turma](https://github.com/CilesioMeurer/erps/wiki/Cadastrar-Turma)
 
 ## FLUXO PRINCIPAL
 
