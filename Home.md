@@ -16,7 +16,7 @@
 * [Digitar notas dos trabalhos](Digitar-notas-dos-trabalhos)
 * [Consultar notas](Consultar-notas)
 * [Consultar agenda das avaliações](Consultar-agendamento-das-avaliações)
-* Agendar avaliação
+* Agendar avaliação(Agendar-avaliação)
 
 ## Financeiro
 
