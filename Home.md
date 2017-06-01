@@ -14,7 +14,7 @@
 * Transferir aluno
 * [Digitar notas das avaliações](Digitar-notas-das-avaliações)
 * [Digitar notas dos trabalhos](Digitar-notas-dos-trabalhos)
-* Consultar notas
+* [Consultar notas](Consultar-notas)
 * Consultar agenda das avaliações
 * Agendar avaliação
 
