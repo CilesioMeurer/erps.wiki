@@ -10,10 +10,10 @@ Insere a nota de trabalhos previamente corrigidos.
 
 ## PRÉ-CONDIÇÕES
 
-[Cadastro de alunos](Cadastrar-aluno)
-[Cadastro de professor](Cadastrar-professor)
-[Cadastro de Disciplina](Cadastrar-disciplina)
-[Cadastro de Turmas](Cadastrar-turma)
+1. [Cadastro de alunos](Cadastrar-aluno)
+2. [Cadastro de professor](Cadastrar-professor)
+3. [Cadastro de Disciplina](Cadastrar-disciplina)
+4. [Cadastro de Turmas](Cadastrar-turma)
 
 ## FLUXO PRINCIPAL
 
