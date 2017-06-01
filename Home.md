@@ -12,7 +12,7 @@
 
 * Enturmar aluno
 * Transferir aluno
-* Digitar notas das avaliações
+* [Digitar notas das avaliações](Digitar-notas-das-avaliações)
 * Digitar notas dos trabalhos
 * Consultar notas
 * Consultar agenda das avaliações
