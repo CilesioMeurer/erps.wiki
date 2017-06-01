@@ -10,10 +10,10 @@ Insere a nota de avaliações previamente corrigidas.
 
 ## PRÉ-CONDIÇÕES
 
-1. [Cadastro de alunos](Cadastrar_aluno)
-2. [Cadastro de professor](Cadastrar_professor)
-3. [Cadastro de Disciplina](Cadastrar_disciplina)
-4. [Cadastro de Turmas](Cadastrar_turma)
+1. [Cadastro de alunos](Cadastrar-aluno)
+2. [Cadastro de professor](Cadastrar-professor)
+3. [Cadastro de Disciplina](Cadastrar-disciplina)
+4. [Cadastro de Turmas](Cadastrar-turma)
 
 ## FLUXO PRINCIPAL
 
