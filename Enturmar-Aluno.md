@@ -1,4 +1,4 @@
-# Enturmar turma
+# Enturmar Aluno
 
 ## DESCRIÇÃO
 
