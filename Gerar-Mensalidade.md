@@ -17,7 +17,7 @@ Gerar boleto da mensalidade.
 
 1. Usuário acessa o emissor de boletos.
 2. Sistema exibe os boletos a serem gerados e os que foram pagos anteriormente.
-3. Usuário seleciona a opção "GERAR BOLETO"
+3. Usuário seleciona a opção "GERAR BOLETO".
 4. Sistema exibe a tela o boleto emitido, com os seguintes campos: NOME, TURNO, CURSO, VALOR, CONDIÇÕES DE TAXAS E JUROS (Caso de vencimento do boleto).
 5. Usuário preenche todos os campos e clica em "EMITIR".
 6. O usuário clica em "EMITIR".
@@ -34,7 +34,7 @@ Gerar boleto da mensalidade.
 
 ## REGRAS DE NEGÓCIO
 
-**(R1)** Gerar Segunda.
+**(R1)** Gerar Segunda
 
 * Gera a segunda via de boleto.
 
