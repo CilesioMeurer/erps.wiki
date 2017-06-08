@@ -26,7 +26,7 @@ Gerar boleto da mensalidade.
 ## FLUXOS ALTERNATIVOS
 
 ## ESTRUTURAS DE DADOS
-###(GERAR MENSALIDADE)
+### (GERAR MENSALIDADE)
 
 1. Nome do Pagador.
 2. Valor a pagar.
