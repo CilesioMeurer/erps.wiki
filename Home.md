@@ -20,7 +20,7 @@
 
 ## Financeiro
 
-* [Gerar mensalidade](Gerar_Mensalidade)
+* [Gerar mensalidade](Gerar-Mensalidade)
 * Imprimir carnê
 * Enviar carnê por e-mail
 * Consolidar extrato bancário
